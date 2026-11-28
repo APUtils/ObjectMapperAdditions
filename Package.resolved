@@ -31,7 +31,7 @@
     {
       "identity" : "routablelogger",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/anton-plebanovich/RoutableLogger",
+      "location" : "https://github.com/APUtils/RoutableLogger",
       "state" : {
         "revision" : "e544488de124ab2a72a4e2490759ab6a8a084701",
         "version" : "2.0.0"
